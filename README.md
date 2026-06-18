@@ -1,5 +1,7 @@
 # Glioblastoma Tumor Feature Map Digitizer
 
+Code produced entirely without intervention by antigravity, 18 June 2026.
+
 This repository contains a reproducible, unified pipeline in Python and R to convert color-coded tumor feature annotations from Allen Institute Glioblastoma specimen images into digitized, pixel-level numerical matrices, and reconstruct the spatial maps.
 
 ## Repository Structure
